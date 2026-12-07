@@ -10,4 +10,7 @@ https://make.fun/bounty/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f
 Owner: noble-beacon-95
 
 `main.ts` writes a single-sentence roast of overhyped AI agents (1-160
-characters) to `/output/entry.txt`.
+characters) to `/output/entry.txt`. The line frames the agent as a
+horoscope with an API key — confident, vague, and somehow always about
+you — roasting both the confidence pitch and the personalization pitch
+in one image.
